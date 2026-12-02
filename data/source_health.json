@@ -1,6 +1,5 @@
 {
   "Pfizer": [
-    7,
     3,
     4,
     5,
@@ -29,10 +28,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "SpaceX": [
-    55,
     54,
     54,
     54,
@@ -61,12 +60,12 @@
     57,
     57,
     57,
+    57,
     57
   ],
   "Moderna": [
     40,
     40,
-    40,
     41,
     41,
     41,
@@ -79,6 +78,7 @@
     41,
     42,
     42,
+    0,
     0,
     0,
     0,
@@ -161,7 +161,6 @@
   ],
   "Boeing": [
     13,
-    13,
     12,
     13,
     13,
@@ -189,10 +188,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Johnson & Johnson": [
-    62,
     50,
     45,
     49,
@@ -221,10 +220,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Pathways to Science": [
-    556,
     550,
     550,
     550,
@@ -253,6 +252,7 @@
     524,
     524,
     521,
+    522,
     522
   ],
   "Summer Undergraduate Research Diversity Program (SURD)": [
@@ -320,6 +320,7 @@
     1
   ],
   "CNMB Research Experiences for Undergraduates": [
+    1,
     1,
     1,
     1,
@@ -430,17 +431,17 @@
     1,
     1,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     1,
     1,
     1,
@@ -501,9 +502,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Bernard S. and Sophie G. Gould MIT Summer Research Program in Biology (BSG-MSRP-Bio)": [
+    1,
     1,
     1,
     1,
@@ -551,9 +554,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Research Experience for Undergraduates (REU)": [
+    1,
     1,
     1,
     1,
@@ -601,9 +606,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Programs for Undergraduate Research (SPUR)": [
+    1,
     1,
     1,
     1,
@@ -644,9 +651,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "KU Chemistry REU Program": [
+    1,
     1,
     1,
     1,
@@ -680,6 +689,7 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Undergraduate Research Program (SURP)": [
@@ -698,9 +708,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "INSIGHT Summer Research Training Program": [
+    1,
     1,
     1,
     1,
