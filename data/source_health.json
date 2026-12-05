@@ -1,6 +1,5 @@
 {
   "Pfizer": [
-    5,
     4,
     4,
     4,
@@ -12,6 +11,7 @@
     7,
     7,
     7,
+    0,
     0,
     0,
     0,
@@ -32,7 +32,6 @@
     0
   ],
   "SpaceX": [
-    54,
     55,
     57,
     58,
@@ -61,6 +60,7 @@
     57,
     57,
     54,
+    53,
     53
   ],
   "Moderna": [
@@ -68,7 +68,6 @@
     41,
     41,
     41,
-    41,
     40,
     41,
     40,
@@ -76,6 +75,7 @@
     41,
     42,
     42,
+    0,
     0,
     0,
     0,
@@ -161,7 +161,6 @@
   ],
   "Boeing": [
     13,
-    13,
     11,
     9,
     10,
@@ -189,10 +188,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Johnson & Johnson": [
-    49,
     49,
     43,
     41,
@@ -221,10 +220,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Pathways to Science": [
-    550,
     550,
     550,
     550,
@@ -253,6 +252,7 @@
     522,
     522,
     523,
+    525,
     525
   ],
   "Summer Undergraduate Research Diversity Program (SURD)": [
@@ -428,7 +428,6 @@
     1,
     1,
     1,
-    1,
     0,
     0,
     0,
@@ -445,7 +444,8 @@
     1,
     1,
     1,
-    1
+    1,
+    0
   ],
   "NSF REU at LRSM": [
     1,
@@ -505,9 +505,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Bernard S. and Sophie G. Gould MIT Summer Research Program in Biology (BSG-MSRP-Bio)": [
+    1,
     1,
     1,
     1,
@@ -561,9 +563,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Research Experience for Undergraduates (REU)": [
+    1,
     1,
     1,
     1,
@@ -617,9 +621,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Programs for Undergraduate Research (SPUR)": [
+    1,
     1,
     1,
     1,
@@ -666,9 +672,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "KU Chemistry REU Program": [
+    1,
     1,
     1,
     1,
@@ -708,6 +716,7 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Undergraduate Research Program (SURP)": [
@@ -729,9 +738,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "INSIGHT Summer Research Training Program": [
+    1,
     1,
     1,
     1,
