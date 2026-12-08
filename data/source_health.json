@@ -3,13 +3,13 @@
     4,
     4,
     4,
-    4,
     6,
     6,
     7,
     7,
     7,
     7,
+    0,
     0,
     0,
     0,
@@ -32,7 +32,6 @@
     0
   ],
   "SpaceX": [
-    57,
     58,
     58,
     57,
@@ -61,12 +60,12 @@
     54,
     53,
     53,
-    53
+    53,
+    55
   ],
   "Moderna": [
     41,
     41,
-    41,
     40,
     41,
     40,
@@ -74,6 +73,7 @@
     41,
     42,
     42,
+    0,
     0,
     0,
     0,
@@ -160,7 +160,6 @@
     1
   ],
   "Boeing": [
-    11,
     9,
     10,
     10,
@@ -189,10 +188,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Johnson & Johnson": [
-    43,
     41,
     41,
     38,
@@ -221,10 +220,10 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "Pathways to Science": [
-    550,
     550,
     550,
     550,
@@ -251,6 +250,7 @@
     522,
     522,
     523,
+    525,
     525,
     525,
     525
@@ -426,7 +426,6 @@
     1,
     1,
     1,
-    1,
     0,
     0,
     0,
@@ -444,6 +443,7 @@
     1,
     1,
     1,
+    0,
     0,
     0
   ],
@@ -507,9 +507,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Bernard S. and Sophie G. Gould MIT Summer Research Program in Biology (BSG-MSRP-Bio)": [
+    1,
     1,
     1,
     1,
@@ -567,9 +569,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Research Experience for Undergraduates (REU)": [
+    1,
     1,
     1,
     1,
@@ -627,9 +631,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Programs for Undergraduate Research (SPUR)": [
+    1,
     1,
     1,
     1,
@@ -680,9 +686,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "KU Chemistry REU Program": [
+    1,
     1,
     1,
     1,
@@ -726,6 +734,7 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Undergraduate Research Program (SURP)": [
@@ -749,9 +758,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "INSIGHT Summer Research Training Program": [
+    1,
     1,
     1,
     1,
