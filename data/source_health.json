@@ -1,7 +1,7 @@
 {
   "Pfizer": [
     7,
-    7,
+    0,
     0,
     0,
     0,
@@ -33,7 +33,6 @@
   ],
   "SpaceX": [
     57,
-    57,
     55,
     55,
     55,
@@ -61,11 +60,12 @@
     57,
     57,
     57,
+    57,
     57
   ],
   "Moderna": [
     42,
-    42,
+    0,
     0,
     0,
     0,
@@ -160,8 +160,8 @@
     1
   ],
   "Boeing": [
-    9,
     6,
+    0,
     0,
     0,
     0,
@@ -192,8 +192,8 @@
     0
   ],
   "Johnson & Johnson": [
-    23,
     18,
+    0,
     0,
     0,
     0,
@@ -224,7 +224,6 @@
     0
   ],
   "Pathways to Science": [
-    552,
     547,
     540,
     540,
@@ -250,6 +249,7 @@
     525,
     525,
     525,
+    527,
     527,
     527,
     527,
@@ -418,7 +418,6 @@
   "Summer 2027 Aerospace Systems Engineering Internship - Undergraduate": [
     1,
     1,
-    1,
     0,
     0,
     0,
@@ -443,6 +442,7 @@
     0,
     0,
     0,
+    1,
     1,
     1,
     1
@@ -700,9 +700,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "KU Chemistry REU Program": [
+    1,
     1,
     1,
     1,
@@ -762,6 +764,7 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "Summer Undergraduate Research Program (SURP)": [
@@ -793,9 +796,11 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "INSIGHT Summer Research Training Program": [
+    1,
     1,
     1,
     1,
