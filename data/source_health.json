@@ -36,7 +36,6 @@
     55,
     55,
     55,
-    55,
     56,
     57,
     57,
@@ -61,6 +60,7 @@
     57,
     57,
     57,
+    59,
     59
   ],
   "Moderna": [
@@ -226,7 +226,6 @@
   "Pathways to Science": [
     540,
     540,
-    540,
     542,
     542,
     542,
@@ -253,7 +252,8 @@
     527,
     527,
     527,
-    527
+    527,
+    528
   ],
   "Summer Undergraduate Research Diversity Program (SURD)": [
     1,
@@ -416,7 +416,6 @@
     1
   ],
   "Summer 2027 Aerospace Systems Engineering Internship - Undergraduate": [
-    1,
     0,
     0,
     0,
@@ -441,6 +440,7 @@
     0,
     0,
     0,
+    1,
     1,
     1,
     1,
