@@ -1,212 +1,5 @@
 [
   {
-    "kind": "verify",
-    "started": "2026-11-17T16:39:54+00:00",
-    "finished": "2026-11-17T16:58:21+00:00",
-    "sources": {
-      "SpaceX": {
-        "found": 8,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Moderna": {
-        "found": 40,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 10,
-        "status": "ok",
-        "note": ""
-      },
-      "Johnson & Johnson": {
-        "found": 62,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 58,
-        "status": "ok",
-        "note": ""
-      },
-      "Pathways to Science": {
-        "found": 492,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Undergraduate Research Diversity Program (SURD)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "MagLab Research Experiences for Undergraduates (REU)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "CNMB Research Experiences for Undergraduates": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Pitt Public Health Undergraduate Scholars Program (PHUSP)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer 2027 Aerospace Systems Engineering Internship - Undergraduate": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 1,
-        "status": "ok",
-        "note": ""
-      },
-      "NSF REU at LRSM": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Undergraduate Summer Research Program": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Research Experiences for Undergraduates (REU)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Research Experience for Undergraduates (REU)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Undergraduate Research in Astronomy (REU)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Programs for Undergraduate Research (SPUR)": {
-        "found": 3,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Undergraduate Research Program": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Young Scholars Summer Research Program": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "KU Chemistry REU Program": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Internship in Biological Sciences in Public Health": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "Summer Undergraduate Research Program (SURP)": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      },
-      "INSIGHT Summer Research Training Program": {
-        "found": 1,
-        "read": 0,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "status": "ok",
-        "note": ""
-      }
-    },
-    "added": [],
-    "updated": [],
-    "removed": [],
-    "failed": [],
-    "warnings": [],
-    "llm": {},
-    "checks": {
-      "live": 552,
-      "gone": 0,
-      "error": 69
-    }
-  },
-  {
     "kind": "requests",
     "started": "2026-11-17T19:29:13+00:00",
     "finished": "2026-11-17T19:29:13+00:00",
@@ -20059,6 +19852,213 @@
       "output_tokens": 0,
       "cache_read_input_tokens": 0,
       "calls": 0
+    }
+  },
+  {
+    "kind": "verify",
+    "started": "2026-12-28T17:28:46+00:00",
+    "finished": "2026-12-28T17:46:04+00:00",
+    "sources": {
+      "SpaceX": {
+        "found": 8,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Moderna": {
+        "found": 40,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 40,
+        "status": "ok",
+        "note": ""
+      },
+      "Johnson & Johnson": {
+        "found": 61,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 60,
+        "status": "ok",
+        "note": ""
+      },
+      "Pathways to Science": {
+        "found": 477,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Undergraduate Research Diversity Program (SURD)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "MagLab Research Experiences for Undergraduates (REU)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "CNMB Research Experiences for Undergraduates": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Pitt Public Health Undergraduate Scholars Program (PHUSP)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer 2027 Aerospace Systems Engineering Internship - Undergraduate": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "NSF REU at LRSM": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Undergraduate Summer Research Program": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Research Experiences for Undergraduates (REU)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Research Experience for Undergraduates (REU)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Undergraduate Research in Astronomy (REU)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Programs for Undergraduate Research (SPUR)": {
+        "found": 2,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Undergraduate Research Program": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Young Scholars Summer Research Program": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "KU Chemistry REU Program": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Internship in Biological Sciences in Public Health": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "Summer Undergraduate Research Program (SURP)": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      },
+      "INSIGHT Summer Research Training Program": {
+        "found": 1,
+        "read": 0,
+        "added": 0,
+        "updated": 0,
+        "skipped": 0,
+        "status": "ok",
+        "note": ""
+      }
+    },
+    "added": [],
+    "updated": [],
+    "removed": [],
+    "failed": [],
+    "warnings": [],
+    "llm": {},
+    "checks": {
+      "live": 504,
+      "gone": 0,
+      "error": 100
     }
   }
 ]
